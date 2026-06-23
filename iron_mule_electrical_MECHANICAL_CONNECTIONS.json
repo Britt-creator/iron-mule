@@ -1,0 +1,1107 @@
+[
+  {
+    "label": "Grade 10.9 flange bolts and alignment pins",
+    "source": "front_frame_section",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "Grade 10.9 flange bolts and alignment pins",
+    "source": "center_frame_section",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "M12 vibration-isolated mounting bolts",
+    "source": "center_frame_section",
+    "target": "monotube_boiler_core"
+  },
+  {
+    "label": "M10 flange bolts",
+    "source": "center_frame_section",
+    "target": "lfp_battery_tray"
+  },
+  {
+    "label": "Quarter-turn fasteners to internal bed rails",
+    "source": "rear_frame_section",
+    "target": "faraday_storage_box"
+  },
+  {
+    "label": "Press-fit into steering column support bracket",
+    "source": "front_frame_section",
+    "target": "steer_column_bushing"
+  },
+  {
+    "label": "M6 bolts to front grill support",
+    "source": "front_frame_section",
+    "target": "headlight_unit_left_mount"
+  },
+  {
+    "label": "M6 bolts to front grill support",
+    "source": "front_frame_section",
+    "target": "headlight_unit_right_mount"
+  },
+  {
+    "label": "M5 machine screws to dashboard frame",
+    "source": "center_frame_section",
+    "target": "analog_gauge_cluster_mount"
+  },
+  {
+    "label": "M5 bolts to firewall flange",
+    "source": "center_frame_section",
+    "target": "fuse_block_chassis_mount"
+  },
+  {
+    "label": "Snap-fit to dashboard console",
+    "source": "center_frame_section",
+    "target": "analog_coolant_temp_mount"
+  },
+  {
+    "label": "Snap-fit to dashboard console",
+    "source": "center_frame_section",
+    "target": "steam_pressure_gauge_mount"
+  },
+  {
+    "label": "mount",
+    "source": "analog_gauge_cluster_mount",
+    "target": "analog_oil_pressure"
+  },
+  {
+    "label": "mount",
+    "source": "fuse_block_chassis_mount",
+    "target": "fuse_block_modular"
+  },
+  {
+    "label": "mount",
+    "source": "lfp_battery_tray",
+    "target": "primary_battery_lfp"
+  },
+  {
+    "label": "mount",
+    "source": "analog_coolant_temp_mount",
+    "target": "analog_coolant_temp"
+  },
+  {
+    "label": "mount",
+    "source": "steam_pressure_gauge_mount",
+    "target": "steam_pressure_gauge"
+  },
+  {
+    "label": "mount",
+    "source": "headlight_unit_left_mount",
+    "target": "headlight_unit_left"
+  },
+  {
+    "label": "mount",
+    "source": "headlight_unit_right_mount",
+    "target": "headlight_unit_right"
+  },
+  {
+    "label": "M4 mounting bracket",
+    "source": "analog_gauge_cluster_mount",
+    "target": "steam_pressure_gauge"
+  },
+  {
+    "label": "M8 bolts to bulkhead bracket",
+    "source": "front_frame_section",
+    "target": "wiper_motor_assembly"
+  },
+  {
+    "label": "Tapered splined shaft fit",
+    "source": "wiper_motor_assembly",
+    "target": "wiper_linkage_arm"
+  },
+  {
+    "label": "Recessed grommet mount in body panel",
+    "source": "front_frame_section",
+    "target": "led_turn_front_left"
+  },
+  {
+    "label": "Recessed grommet mount in body panel",
+    "source": "front_frame_section",
+    "target": "led_turn_front_right"
+  },
+  {
+    "label": "Adjustable hose clamp to steering column",
+    "source": "front_frame_section",
+    "target": "turn_signal_switch"
+  },
+  {
+    "label": "engine_mount_isolators",
+    "source": "front_frame_section",
+    "target": "multi_fuel_engine"
+  },
+  {
+    "label": "V-belt drive",
+    "source": "multi_fuel_engine",
+    "target": "mechanical_alternator"
+  },
+  {
+    "label": "Exhaust heat exchanger manifold",
+    "source": "multi_fuel_engine",
+    "target": "monotube_boiler_core"
+  },
+  {
+    "label": "frame_coupling_bolts",
+    "source": "front_frame_section",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "frame_coupling_bolts",
+    "source": "center_frame_section",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "M12 Grade 10.9 Bolts",
+    "source": "steering_rack_assembly",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Universal Joint Splined Coupling",
+    "source": "steer_column_bushing",
+    "target": "steering_rack_assembly"
+  },
+  {
+    "label": "Welded Seat Rails",
+    "source": "bench_seat_unit",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "Grommet Mount in Rear Panel",
+    "source": "led_tail_lights",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "M10 Grade 8.8 tank straps",
+    "source": "rear_frame_section",
+    "target": "fuel_tank_assembly"
+  },
+  {
+    "label": "M6 mounting bolts",
+    "source": "multi_fuel_engine",
+    "target": "mechanical_fuel_pump"
+  },
+  {
+    "label": "Rubber-isolated radiator mounts",
+    "source": "front_frame_section",
+    "target": "engine_radiator"
+  },
+  {
+    "label": "Stitch-welded to chassis rails",
+    "source": "center_frame_section",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "M12 seat track bolts",
+    "source": "cabin_floor_firewall",
+    "target": "bench_seat_unit"
+  },
+  {
+    "label": "M12 Grade 10.9 anchor bolts",
+    "source": "cabin_floor_firewall",
+    "target": "retractable_seatbelts"
+  },
+  {
+    "label": "M12 shoulder anchor bolts",
+    "source": "center_frame_section",
+    "target": "retractable_seatbelts"
+  },
+  {
+    "label": "Flush mount bracket",
+    "source": "analog_gauge_cluster_mount",
+    "target": "gps_speedometer"
+  },
+  {
+    "label": "Spring Shackles and Pins",
+    "source": "front_frame_section",
+    "target": "leaf_spring_front"
+  },
+  {
+    "label": "Spring Shackles and Pins",
+    "source": "rear_frame_section",
+    "target": "leaf_spring_rear"
+  },
+  {
+    "label": "Heavy Duty U-Bolts",
+    "source": "leaf_spring_rear",
+    "target": "dual_input_differential"
+  },
+  {
+    "label": "M14 Lug Nuts",
+    "source": "wheel_rim_steel",
+    "target": "dual_input_differential"
+  },
+  {
+    "label": "1/8 NPT Flare Fittings",
+    "source": "braking_system_master",
+    "target": "brake_line_kit"
+  },
+  {
+    "label": "Banjo Bolts",
+    "source": "brake_line_kit",
+    "target": "brake_caliper_front"
+  },
+  {
+    "label": "Banjo Bolts",
+    "source": "brake_line_kit",
+    "target": "brake_caliper_rear"
+  },
+  {
+    "label": "M10 Grade 10.9 Bolts through reinforced floor plate",
+    "source": "cabin_floor_firewall",
+    "target": "pedal_box_assembly"
+  },
+  {
+    "label": "Clevis pin and cotter key",
+    "source": "pedal_box_assembly",
+    "target": "accelerator_cable"
+  },
+  {
+    "label": "Pushrod interface with jam nut",
+    "source": "pedal_box_assembly",
+    "target": "clutch_master_cylinder"
+  },
+  {
+    "label": "M8 Grade 8.8 bolts with vibration dampers",
+    "source": "cabin_floor_firewall",
+    "target": "shifter_assembly"
+  },
+  {
+    "label": "Spherical rod ends with lock nuts",
+    "source": "shifter_assembly",
+    "target": "shift_linkage_rods"
+  },
+  {
+    "label": "Mechanical pushrod connection",
+    "source": "pedal_box_assembly",
+    "target": "braking_system_master"
+  },
+  {
+    "label": "engine_mount_isolators",
+    "source": "front_frame_section",
+    "target": "multi_fuel_engine"
+  },
+  {
+    "label": "frame_coupling_bolts",
+    "source": "front_frame_section",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "frame_coupling_bolts",
+    "source": "center_frame_section",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "high-pressure steel piping",
+    "source": "monotube_boiler_core",
+    "target": "steam_throttle_valve"
+  },
+  {
+    "label": "Universal bayonet mount",
+    "source": "wiper_linkage_arm",
+    "target": "wiper_blades_set"
+  },
+  {
+    "label": "M6 machine screws",
+    "source": "cabin_floor_firewall",
+    "target": "wiper_fluid_reservoir"
+  },
+  {
+    "label": "2-inch hose clamp",
+    "source": "steam_condenser",
+    "target": "final_exhaust_pipe"
+  },
+  {
+    "label": "Rubber-isolated exhaust hangers",
+    "source": "rear_frame_section",
+    "target": "final_exhaust_pipe"
+  },
+  {
+    "label": "M10 Grade 10.9 bolts",
+    "source": "cabin_floor_firewall",
+    "target": "handbrake_lever"
+  },
+  {
+    "label": "Clevis pin",
+    "source": "handbrake_lever",
+    "target": "parking_brake_cables"
+  },
+  {
+    "label": "Mechanical lever interface",
+    "source": "parking_brake_cables",
+    "target": "brake_caliper_rear"
+  },
+  {
+    "label": "M6 mounting bolts and thermal paste",
+    "source": "traction_inverter_24v",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "M12 heavy-duty motor mount bracket",
+    "source": "electric_traction_motor",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "Panel mount to center console",
+    "source": "cabin_floor_firewall",
+    "target": "e_stop_button"
+  },
+  {
+    "label": "Clevis pin",
+    "source": "pedal_box_assembly",
+    "target": "clutch_linkage_mechanical"
+  },
+  {
+    "label": "trim_fastener_screws",
+    "source": "interior_upholstery_kit",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "loom_mounting_clips",
+    "source": "wiring_loom_main",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M16 through-bolt",
+    "source": "frame_coupling_bolts",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "M16 through-bolt",
+    "source": "frame_coupling_bolts",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M12 bolt",
+    "source": "engine_mount_isolators",
+    "target": "multi_fuel_engine"
+  },
+  {
+    "label": "M12 bolt",
+    "source": "engine_mount_isolators",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Self-tapping screw",
+    "source": "loom_mounting_clips",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Self-tapping screw",
+    "source": "loom_mounting_clips",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "M6 bolt to radiator support",
+    "source": "loom_junction_box_front",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "M6 bolt to crossmember",
+    "source": "loom_junction_box_rear",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "Internal fill",
+    "source": "fluid_pack_engine",
+    "target": "multi_fuel_engine"
+  },
+  {
+    "label": "Threaded ball joint",
+    "source": "steering_rack_assembly",
+    "target": "tie_rod_assembly"
+  },
+  {
+    "label": "Tapered stud with castle nut",
+    "source": "tie_rod_assembly",
+    "target": "steering_knuckle_l"
+  },
+  {
+    "label": "Tapered stud with castle nut",
+    "source": "tie_rod_assembly",
+    "target": "steering_knuckle_r"
+  },
+  {
+    "label": "Upper and lower ball joints",
+    "source": "steering_knuckle_l",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Upper and lower ball joints",
+    "source": "steering_knuckle_r",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Nylon fan shroud ties",
+    "source": "engine_radiator",
+    "target": "radiator_fan_24v"
+  },
+  {
+    "label": "M12 high-tensile bolts",
+    "source": "center_frame_section",
+    "target": "operator_seat"
+  },
+  {
+    "label": "M10 high-tensile bolts",
+    "source": "center_frame_section",
+    "target": "passenger_seat"
+  },
+  {
+    "label": "M6 stainless button-head screws",
+    "source": "cabin_floor_firewall",
+    "target": "dash_panel_main"
+  },
+  {
+    "label": "Flush mount fasteners",
+    "source": "dash_panel_main",
+    "target": "analog_gauge_cluster_mount"
+  },
+  {
+    "label": "M4 self-tapping screw",
+    "source": "cabin_floor_firewall",
+    "target": "fan_relay_module"
+  },
+  {
+    "label": "M16 Grade 10.9 Flange Bolts",
+    "source": "front_frame_section",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M16 Grade 10.9 Flange Bolts",
+    "source": "center_frame_section",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "Engine Vibration Mounts",
+    "source": "multi_fuel_engine",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Mechanical Linkage",
+    "source": "accelerator_cable",
+    "target": "pedal_box_assembly"
+  },
+  {
+    "label": "Mechanical Linkage",
+    "source": "clutch_linkage_mechanical",
+    "target": "pedal_box_assembly"
+  },
+  {
+    "label": "Exhaust Manifold Wrap",
+    "source": "monotube_boiler_core",
+    "target": "multi_fuel_engine"
+  },
+  {
+    "label": "M12 Grade 10.9 Bolts",
+    "source": "turbine_mounting_plate",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M12 high-temp isolation bolts",
+    "source": "center_frame_section",
+    "target": "supercritical_burner_assembly"
+  },
+  {
+    "label": "Flanged exhaust interface",
+    "source": "monotube_boiler_core",
+    "target": "supercritical_burner_assembly"
+  },
+  {
+    "label": "Heavy duty steel saddles and M20 bolts",
+    "source": "hp_steam_accumulator",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M12 bolts and belt-drive interface",
+    "source": "supercritical_feed_pump",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Toothed timing belt drive",
+    "source": "multi_fuel_engine",
+    "target": "supercritical_feed_pump"
+  },
+  {
+    "label": "1/8 NPT compression fitting",
+    "source": "monotube_boiler_core",
+    "target": "high_temp_k_thermocouple"
+  },
+  {
+    "label": "1/2 inch NPT threaded port",
+    "source": "monotube_boiler_core",
+    "target": "boiler_pop_off_valve"
+  },
+  {
+    "label": "3/4 inch NPT threaded port",
+    "source": "hp_steam_accumulator",
+    "target": "accumulator_pop_off_valve"
+  },
+  {
+    "label": "Mechanical trip-wire linkage",
+    "source": "centrifugal_governor",
+    "target": "steam_bypass_valve"
+  },
+  {
+    "label": "Parallel bypass plumbing to condenser",
+    "source": "steam_bypass_valve",
+    "target": "monotube_boiler_core"
+  },
+  {
+    "label": "Splined shaft fit",
+    "source": "electric_traction_motor",
+    "target": "shear_pin_coupling"
+  },
+  {
+    "label": "M10 Grade 5.0 shear pins",
+    "source": "shear_pin_coupling",
+    "target": "dual_input_differential"
+  },
+  {
+    "label": "Mechanical pull-cable linkage",
+    "source": "pedal_box_assembly",
+    "target": "dead_man_cutoff_valve"
+  },
+  {
+    "label": "3/4 inch high-temp silicone hoses",
+    "source": "steam_condenser",
+    "target": "aux_condenser_radiator"
+  },
+  {
+    "label": "M8 isolation mounts",
+    "source": "aux_condenser_radiator",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Steel strap mounts",
+    "source": "rear_frame_section",
+    "target": "coolant_expansion_tank"
+  },
+  {
+    "label": "Hose clamp connection",
+    "source": "aux_condenser_radiator",
+    "target": "aux_coolant_pump"
+  },
+  {
+    "label": "316L Compression Fitting",
+    "source": "stainless_fuel_line_kit",
+    "target": "fuel_tank_assembly"
+  },
+  {
+    "label": "316L Compression Fitting",
+    "source": "stainless_fuel_line_kit",
+    "target": "mechanical_fuel_pump"
+  },
+  {
+    "label": "NPT Adapter",
+    "source": "stainless_fuel_line_kit",
+    "target": "multi_fuel_engine"
+  },
+  {
+    "label": "M8 Vibration Isolation Mounts",
+    "source": "argon_degassing_unit",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "Steel Tank Brackets",
+    "source": "argon_tank_small",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "High-pressure flared tubing",
+    "source": "argon_degassing_unit",
+    "target": "supercritical_feed_pump"
+  },
+  {
+    "label": "Tri-clamp flange connection",
+    "source": "final_exhaust_pipe",
+    "target": "fractional_condensation_column"
+  },
+  {
+    "label": "1/4-inch NPT stainless tubing",
+    "source": "fractional_condensation_column",
+    "target": "aromatic_collection_vessel"
+  },
+  {
+    "label": "Linkage rod to air shutter",
+    "source": "supercritical_burner_assembly",
+    "target": "air_intake_actuator"
+  },
+  {
+    "label": "M18x1.5 threaded bung",
+    "source": "final_exhaust_pipe",
+    "target": "exhaust_gas_oxygen_sensor"
+  },
+  {
+    "label": "Adhesive backed compression",
+    "source": "shingle_panel_kit",
+    "target": "epdm_bulb_seals"
+  },
+  {
+    "label": "Overlapping 1-inch flange shingle",
+    "source": "shingle_panel_kit",
+    "target": "shingle_panel_kit"
+  },
+  {
+    "label": "M10 Grade 10.9 Bolts",
+    "source": "overhanging_roof_cap",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "Weld-on attachment",
+    "source": "tilt_hood_hinge",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "M8 Bolts to hood section",
+    "source": "shingle_panel_kit",
+    "target": "tilt_hood_hinge"
+  },
+  {
+    "label": "Perimeter seal compression",
+    "source": "overhanging_roof_cap",
+    "target": "epdm_bulb_seals"
+  },
+  {
+    "label": "M8 bolts through pre-drilled holes",
+    "source": "shingle_panel_kit",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M8 mechanical clamping frame",
+    "source": "windshield_glass",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "M8 bolts and backing plate",
+    "source": "side_mirrors",
+    "target": "shingle_panel_kit"
+  },
+  {
+    "label": "M8 fender washers and bolts",
+    "source": "cabin_insulation",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "Mechanical press-fit channel",
+    "source": "weather_stripping",
+    "target": "shingle_panel_kit"
+  },
+  {
+    "label": "M8 mechanical clamping frame",
+    "source": "safety_glass_side_rear",
+    "target": "shingle_panel_kit"
+  },
+  {
+    "label": "M8 bolts",
+    "source": "manual_window_regulator",
+    "target": "shingle_panel_kit"
+  },
+  {
+    "label": "M8 bolts",
+    "source": "door_latch_internal",
+    "target": "shingle_panel_kit"
+  },
+  {
+    "label": "M8 pivot mount",
+    "source": "front_frame_section",
+    "target": "mechanical_throttle_linkage"
+  },
+  {
+    "label": "Rod end bearing",
+    "source": "mechanical_throttle_linkage",
+    "target": "multi_fuel_engine"
+  },
+  {
+    "label": "M8 bolts",
+    "source": "dash_panel_main",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M10 Bolts with Standoffs",
+    "source": "refractory_firebox",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M8 Bolts",
+    "source": "manual_bypass_lever",
+    "target": "dash_panel_main"
+  },
+  {
+    "label": "Mechanical Rod Linkage",
+    "source": "manual_bypass_lever",
+    "target": "steam_bypass_valve"
+  },
+  {
+    "label": "Universal Panel Fastening",
+    "source": "m8_structural_bolt_pack",
+    "target": "shingle_panel_kit"
+  },
+  {
+    "label": "Structural Mounting",
+    "source": "m10_structural_bolt_pack",
+    "target": "refractory_firebox"
+  },
+  {
+    "label": "Mechanical PCB mounting",
+    "source": "m6_standoff_pack",
+    "target": "hybrid_control_unit"
+  },
+  {
+    "label": "M6 threaded attachment",
+    "source": "m6_standoff_pack",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "M6 bolts",
+    "source": "power_dist_terminal_block",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M10 mounting straps with chemical-resistant gaskets",
+    "source": "ammonia_reservoir",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "Nickel-plated compression fittings",
+    "source": "nickel_plumbing_kit",
+    "target": "monotube_boiler_core"
+  },
+  {
+    "label": "Flanged high-pressure interface",
+    "source": "nickel_plumbing_kit",
+    "target": "ammonia_reservoir"
+  },
+  {
+    "label": "Vibration-isolated M8 bolts",
+    "source": "orc_scavenge_compressor",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "ammonia_leak_sensor",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "M10 bolts with vibration isolators",
+    "source": "gel_fuel_hopper",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "1/2-inch reinforced silicone hose",
+    "source": "gel_fuel_hopper",
+    "target": "low_pressure_gel_pump"
+  },
+  {
+    "label": "M6 mounting plate",
+    "source": "low_pressure_gel_pump",
+    "target": "supercritical_burner_assembly"
+  },
+  {
+    "label": "Threaded nozzle adapter",
+    "source": "supercritical_burner_assembly",
+    "target": "wide_aperture_nozzle"
+  },
+  {
+    "label": "High-temperature refractory mortar",
+    "source": "refractory_firebox",
+    "target": "extra_refractory_bricks"
+  },
+  {
+    "label": "M6 bolts",
+    "source": "low_pressure_gel_pump",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "concentric sleeving",
+    "source": "ammonia_secondary_jacket",
+    "target": "nickel_plumbing_kit"
+  },
+  {
+    "label": "flared fitting",
+    "source": "ammonia_secondary_jacket",
+    "target": "ammonia_relief_manifold"
+  },
+  {
+    "label": "high pressure tubing",
+    "source": "accumulator_pop_off_valve",
+    "target": "ammonia_relief_manifold"
+  },
+  {
+    "label": "weighted dip tube",
+    "source": "ammonia_relief_manifold",
+    "target": "scrubbing_bubbler_tank"
+  },
+  {
+    "label": "threaded flange",
+    "source": "scrubbing_bubbler_tank",
+    "target": "emergency_vent_stack"
+  },
+  {
+    "label": "u-bolt clamp",
+    "source": "emergency_vent_stack",
+    "target": "overhanging_roof_cap"
+  },
+  {
+    "label": "1/8 NPT port",
+    "source": "ammonia_secondary_jacket",
+    "target": "jacket_pressure_sensor"
+  },
+  {
+    "label": "M10 mounting straps",
+    "source": "scrubbing_bubbler_tank",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "2-layer brush-on application",
+    "source": "ceramic_epoxy_coating_kit",
+    "target": "front_frame_section"
+  },
+  {
+    "label": "2-layer brush-on application",
+    "source": "ceramic_epoxy_coating_kit",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "2-layer brush-on application",
+    "source": "ceramic_epoxy_coating_kit",
+    "target": "rear_frame_section"
+  },
+  {
+    "label": "Stored within enclosure",
+    "source": "field_repair_jar",
+    "target": "faraday_storage_box"
+  },
+  {
+    "label": "Anti-scratch topcoat",
+    "source": "ceramic_epoxy_coating_kit",
+    "target": "shingle_panel_kit"
+  },
+  {
+    "label": "M8 isolation straps",
+    "source": "aromatic_collection_vessel",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "brushed MoS2-rich coating",
+    "source": "ceramic_epoxy_coating_kit",
+    "target": "frame_coupling_bolts"
+  },
+  {
+    "label": "brushed MoS2-rich coating",
+    "source": "ceramic_epoxy_coating_kit",
+    "target": "m12_chassis_bolt_pack"
+  },
+  {
+    "label": "Nickel-plated NPT union",
+    "source": "ammonia_reservoir",
+    "target": "ammonia_shutoff_solenoid"
+  },
+  {
+    "label": "Nickel-plated compression fitting",
+    "source": "ammonia_shutoff_solenoid",
+    "target": "nickel_plumbing_kit"
+  },
+  {
+    "label": "M5 stainless bolts and lock nuts",
+    "source": "cabin_floor_firewall",
+    "target": "safety_relay_module"
+  },
+  {
+    "label": "M3 standoffs and screws",
+    "source": "cabin_floor_firewall",
+    "target": "pressure_threshold_comparator"
+  },
+  {
+    "label": "Adhesive heat-shrink wire tags",
+    "source": "safety_relay_module",
+    "target": "loom_mounting_clips"
+  },
+  {
+    "label": "1/2 NPT direct thread",
+    "source": "boiler_pop_off_valve",
+    "target": "monotube_boiler_core"
+  },
+  {
+    "label": "3/4 NPT direct thread",
+    "source": "accumulator_pop_off_valve",
+    "target": "hp_steam_accumulator"
+  },
+  {
+    "label": "316L stainless tubing with check valve",
+    "source": "boiler_pop_off_valve",
+    "target": "ammonia_relief_manifold"
+  },
+  {
+    "label": "316L stainless tubing with check valve",
+    "source": "accumulator_pop_off_valve",
+    "target": "ammonia_relief_manifold"
+  },
+  {
+    "label": "NPT union upstream of plumbing",
+    "source": "ammonia_shutoff_solenoid",
+    "target": "ammonia_reservoir"
+  },
+  {
+    "label": "M5 stainless bolts",
+    "source": "fire_suppression_trigger_relay",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "Quick-release vehicle bracket and stainless straps",
+    "source": "cabin_floor_firewall",
+    "target": "electric_fire_suppression_unit"
+  },
+  {
+    "label": "M3 standoffs near existing ammonia sensor",
+    "source": "combustible_vapor_sensor",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "M4 stainless rivets",
+    "source": "phase_selector_card",
+    "target": "faraday_storage_box"
+  },
+  {
+    "label": "M3 standoffs near existing ammonia sensor",
+    "source": "combustible_vapor_sensor_mq2",
+    "target": "cabin_floor_firewall"
+  },
+  {
+    "label": "M4 stainless rivets",
+    "source": "phase_selector_reference_card",
+    "target": "faraday_storage_box"
+  },
+  {
+    "label": "Shaft key and set screw",
+    "source": "turbine_reduction_gearbox",
+    "target": "shear_pin_coupling"
+  },
+  {
+    "label": "M8 flange bolts",
+    "source": "turbine_reduction_gearbox",
+    "target": "turbine_mounting_plate"
+  },
+  {
+    "label": "M10 Grade 10.9 bolts and thermal expansion shims",
+    "source": "enhanced_tesla_housing",
+    "target": "turbine_mounting_plate"
+  },
+  {
+    "label": "Direct splined coupling",
+    "source": "enhanced_tesla_housing",
+    "target": "turbine_reduction_gearbox"
+  },
+  {
+    "label": "Center-axial exhaust ducting",
+    "source": "enhanced_tesla_housing",
+    "target": "steam_condenser"
+  },
+  {
+    "label": "Press-fit into end-caps",
+    "source": "enhanced_tesla_housing",
+    "target": "ceramic_bearing_kit"
+  },
+  {
+    "label": "V-band exhaust flange",
+    "source": "multi_fuel_engine",
+    "target": "exhaust_preheat_exchanger"
+  },
+  {
+    "label": "Insulated high-pressure 316L tubing",
+    "source": "exhaust_preheat_exchanger",
+    "target": "monotube_boiler_core"
+  },
+  {
+    "label": "M10 socket head screws and copper gasket",
+    "source": "enhanced_tesla_housing",
+    "target": "injection_manifold_ring"
+  },
+  {
+    "label": "1/4 inch NPT stainless nipple",
+    "source": "injection_manifold_ring",
+    "target": "nozzle_control_valve"
+  },
+  {
+    "label": "M10 vibration-isolated hangers",
+    "source": "center_frame_section",
+    "target": "exhaust_preheat_exchanger"
+  },
+  {
+    "label": "Tapered interference fit with high-temp sealant",
+    "source": "injection_manifold_ring",
+    "target": "de_laval_nozzle_array"
+  },
+  {
+    "label": "Central shaft with keyway and M12 locking nut",
+    "source": "high_aspect_disk_pack",
+    "target": "enhanced_tesla_housing"
+  },
+  {
+    "label": "Tangential alignment at 2.5mm offset from periphery",
+    "source": "de_laval_nozzle_array",
+    "target": "high_aspect_disk_pack"
+  },
+  {
+    "label": "M5 bolts",
+    "source": "pedal_box_assembly",
+    "target": "tps_mounting_bracket"
+  },
+  {
+    "label": "M3 screws",
+    "source": "tps_mounting_bracket",
+    "target": "throttle_position_sensor"
+  },
+  {
+    "label": "Mechanical linkage clamp",
+    "source": "throttle_position_sensor",
+    "target": "accelerator_cable"
+  },
+  {
+    "label": "1/2 inch NPT nipple",
+    "source": "hp_steam_accumulator",
+    "target": "steam_accumulator_bypass_solenoid"
+  },
+  {
+    "label": "Insulated stainless tubing",
+    "source": "steam_accumulator_bypass_solenoid",
+    "target": "injection_manifold_ring"
+  },
+  {
+    "label": "SAE Bellhousing Bolts",
+    "source": "multi_fuel_engine",
+    "target": "transmission_overdrive_aux"
+  },
+  {
+    "label": "M12 Transmission Crossmember Bolts",
+    "source": "transmission_overdrive_aux",
+    "target": "center_frame_section"
+  },
+  {
+    "label": "Steel Driveshaft with U-Joints",
+    "source": "transmission_overdrive_aux",
+    "target": "dual_input_differential"
+  },
+  {
+    "label": "Shift Linkage Rods",
+    "source": "shifter_assembly",
+    "target": "transmission_overdrive_aux"
+  },
+  {
+    "label": "AN-3 braided hydraulic line",
+    "source": "clutch_master_cylinder",
+    "target": "transmission_overdrive_aux"
+  },
+  {
+    "label": "Bead seating",
+    "source": "wheel_rim_steel",
+    "target": "tires_speed_rated"
+  },
+  {
+    "label": "M10 Grade 10.9 Bolts",
+    "source": "front_frame_section",
+    "target": "steering_stabilizer_dual"
+  },
+  {
+    "label": "U-bolt clamp",
+    "source": "tie_rod_assembly",
+    "target": "steering_stabilizer_dual"
+  }
+]

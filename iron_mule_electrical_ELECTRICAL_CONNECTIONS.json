@@ -1,0 +1,1154 @@
+[
+  {
+    "type": "power",
+    "label": "Backup Power Feed",
+    "source": "backup_battery_lead",
+    "target": "main_power_switch",
+    "current": "100A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "Alternator Charging",
+    "source": "mechanical_alternator",
+    "target": "fuse_block_modular",
+    "current": "80A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "Aux Steam Charging",
+    "source": "steam_generator_peltier",
+    "target": "fuse_block_modular",
+    "current": "10A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "Solar Charging",
+    "source": "solar_charge_controller",
+    "target": "fuse_block_modular",
+    "current": "15A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "Left Headlight Power",
+    "source": "fuse_block_modular",
+    "target": "headlight_unit_left",
+    "current": "5A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "Right Headlight Power",
+    "source": "fuse_block_modular",
+    "target": "headlight_unit_right",
+    "current": "5A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "Oil Gauge Lamp",
+    "source": "fuse_block_modular",
+    "target": "analog_oil_pressure",
+    "current": "100mA",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "Temp Gauge Lamp",
+    "source": "fuse_block_modular",
+    "target": "analog_coolant_temp",
+    "current": "100mA",
+    "voltage": "24V"
+  },
+  {
+    "type": "data",
+    "label": "Oil Pressure Signal",
+    "source": "analog_oil_pressure",
+    "target": "fuse_block_modular",
+    "protocol": "analog",
+    "sourcePin": "Signal",
+    "targetPin": "12x Out"
+  },
+  {
+    "type": "data",
+    "label": "Coolant Temp Signal",
+    "source": "analog_coolant_temp",
+    "target": "fuse_block_modular",
+    "protocol": "analog",
+    "sourcePin": "Signal",
+    "targetPin": "12x Out"
+  },
+  {
+    "type": "data",
+    "label": "Excitation Circuit",
+    "source": "mechanical_alternator",
+    "target": "analog_oil_pressure",
+    "protocol": "gpio",
+    "sourcePin": "I-Term",
+    "targetPin": "12/24V Lamp"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "steam_pressure_gauge",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "24V Lamp +"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "steam_pressure_gauge",
+    "voltage": "0V",
+    "sourcePin": "GND Bus",
+    "targetPin": "24V Lamp -"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "steam_pressure_gauge",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "12/24V Lamp"
+  },
+  {
+    "type": "power",
+    "source": "steam_pressure_gauge",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "Ground",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "turn_signal_switch",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "Power-In"
+  },
+  {
+    "type": "power",
+    "source": "turn_signal_switch",
+    "target": "led_turn_front_left",
+    "voltage": "24V",
+    "sourcePin": "L-Front",
+    "targetPin": "Signal"
+  },
+  {
+    "type": "power",
+    "source": "turn_signal_switch",
+    "target": "led_turn_front_right",
+    "voltage": "24V",
+    "sourcePin": "R-Front",
+    "targetPin": "Signal"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "wiper_motor_assembly",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "High"
+  },
+  {
+    "type": "power",
+    "source": "wiper_motor_assembly",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "led_turn_front_left",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "led_turn_front_right",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "multi_fuel_engine",
+    "voltage": "24V-Switched",
+    "sourcePin": "12x Out",
+    "targetPin": "Starter_SOL"
+  },
+  {
+    "type": "power",
+    "source": "primary_battery_lfp",
+    "target": "multi_fuel_engine",
+    "voltage": "0V",
+    "sourcePin": "V-",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "main_power_switch",
+    "target": "multi_fuel_engine",
+    "voltage": "24V",
+    "sourcePin": "Terminal B",
+    "targetPin": "Starter_BATT"
+  },
+  {
+    "type": "power",
+    "source": "multi_fuel_engine",
+    "target": "mechanical_alternator",
+    "sourcePin": "ALT_BATT",
+    "targetPin": "B+"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "brake_pedal_switch",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "In"
+  },
+  {
+    "type": "power",
+    "source": "brake_pedal_switch",
+    "target": "turn_signal_switch",
+    "voltage": "24V",
+    "sourcePin": "Out",
+    "targetPin": "Brake-In"
+  },
+  {
+    "type": "power",
+    "source": "turn_signal_switch",
+    "target": "led_tail_lights",
+    "voltage": "24V",
+    "sourcePin": "L-Rear",
+    "targetPin": "Stop/Turn"
+  },
+  {
+    "type": "power",
+    "source": "turn_signal_switch",
+    "target": "led_tail_lights",
+    "voltage": "24V",
+    "sourcePin": "R-Rear",
+    "targetPin": "Stop/Turn"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "led_tail_lights",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "Tail"
+  },
+  {
+    "type": "power",
+    "source": "led_tail_lights",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "mechanical_fuel_pump",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "mechanical_fuel_pump",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "gps_speedometer",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "gps_speedometer",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "hybrid_control_unit",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "hybrid_control_unit",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "primary_battery_lfp",
+    "target": "hybrid_control_unit",
+    "voltage": "5V-Diff-CAN",
+    "sourcePin": "CAN-H",
+    "targetPin": "CAN-H"
+  },
+  {
+    "type": "data",
+    "source": "primary_battery_lfp",
+    "target": "hybrid_control_unit",
+    "voltage": "5V-Diff-CAN",
+    "sourcePin": "CAN-L",
+    "targetPin": "CAN-L"
+  },
+  {
+    "type": "data",
+    "source": "analog_oil_pressure",
+    "target": "hybrid_control_unit",
+    "voltage": "0-5V",
+    "sourcePin": "Signal",
+    "targetPin": "AI_OIL"
+  },
+  {
+    "type": "data",
+    "source": "analog_coolant_temp",
+    "target": "hybrid_control_unit",
+    "voltage": "0-5V",
+    "sourcePin": "Signal",
+    "targetPin": "AI_TEMP"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "wiper_fluid_reservoir",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "wiper_fluid_reservoir",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "primary_battery_lfp",
+    "target": "traction_inverter_24v",
+    "voltage": "24V",
+    "sourcePin": "V-",
+    "targetPin": "BATT_NEG"
+  },
+  {
+    "type": "power",
+    "source": "main_power_switch",
+    "target": "traction_inverter_24v",
+    "voltage": "24V",
+    "sourcePin": "Terminal B",
+    "targetPin": "BATT_POS"
+  },
+  {
+    "type": "power",
+    "source": "traction_inverter_24v",
+    "target": "electric_traction_motor",
+    "voltage": "24V-AC",
+    "sourcePin": "PHASE_A",
+    "targetPin": "PHASE_A"
+  },
+  {
+    "type": "power",
+    "source": "traction_inverter_24v",
+    "target": "electric_traction_motor",
+    "voltage": "24V-AC",
+    "sourcePin": "PHASE_B",
+    "targetPin": "PHASE_B"
+  },
+  {
+    "type": "power",
+    "source": "traction_inverter_24v",
+    "target": "electric_traction_motor",
+    "voltage": "24V-AC",
+    "sourcePin": "PHASE_C",
+    "targetPin": "PHASE_C"
+  },
+  {
+    "type": "data",
+    "source": "traction_inverter_24v",
+    "target": "hybrid_control_unit",
+    "voltage": "5V-Diff-CAN",
+    "sourcePin": "CAN_H",
+    "targetPin": "CAN-H"
+  },
+  {
+    "type": "data",
+    "source": "traction_inverter_24v",
+    "target": "hybrid_control_unit",
+    "voltage": "5V-Diff-CAN",
+    "sourcePin": "CAN_L",
+    "targetPin": "CAN-L"
+  },
+  {
+    "type": "power",
+    "source": "main_power_switch",
+    "target": "e_stop_button",
+    "voltage": "24V",
+    "sourcePin": "Terminal B",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "e_stop_button",
+    "target": "fuse_block_modular",
+    "voltage": "24V",
+    "sourcePin": "OUT",
+    "targetPin": "Main V+ "
+  },
+  {
+    "type": "power",
+    "source": "wiring_loom_main",
+    "target": "fuse_block_modular",
+    "voltage": "24V",
+    "sourcePin": "BUS_A",
+    "targetPin": "Main V+ "
+  },
+  {
+    "type": "data",
+    "source": "wiring_loom_main",
+    "target": "hybrid_control_unit",
+    "voltage": "5V",
+    "sourcePin": "BUS_B",
+    "targetPin": "CAN-H"
+  },
+  {
+    "type": "power",
+    "source": "wiring_loom_main",
+    "target": "loom_junction_box_front",
+    "voltage": "24V",
+    "sourcePin": "BUS_A",
+    "targetPin": "BUS_IN"
+  },
+  {
+    "type": "power",
+    "source": "wiring_loom_main",
+    "target": "loom_junction_box_rear",
+    "voltage": "24V",
+    "sourcePin": "BUS_A",
+    "targetPin": "BUS_IN"
+  },
+  {
+    "type": "power",
+    "source": "loom_junction_box_front",
+    "target": "headlight_unit_left",
+    "voltage": "24V",
+    "sourcePin": "OUT_LH",
+    "targetPin": "High"
+  },
+  {
+    "type": "power",
+    "source": "loom_junction_box_front",
+    "target": "headlight_unit_right",
+    "voltage": "24V",
+    "sourcePin": "OUT_RH",
+    "targetPin": "High"
+  },
+  {
+    "type": "power",
+    "source": "loom_junction_box_rear",
+    "target": "led_tail_lights",
+    "voltage": "24V",
+    "sourcePin": "OUT_TAIL",
+    "targetPin": "Tail"
+  },
+  {
+    "type": "power",
+    "source": "loom_junction_box_rear",
+    "target": "mechanical_fuel_pump",
+    "voltage": "24V",
+    "sourcePin": "OUT_PUMP",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "fan_relay_module",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "30_PWR_IN"
+  },
+  {
+    "type": "power",
+    "source": "fan_relay_module",
+    "target": "radiator_fan_24v",
+    "voltage": "24V",
+    "sourcePin": "87_PWR_OUT",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "radiator_fan_24v",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "fan_relay_module",
+    "voltage": "24V",
+    "sourcePin": "FAN_CTRL",
+    "targetPin": "86_COIL_POS"
+  },
+  {
+    "type": "power",
+    "source": "fan_relay_module",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "85_COIL_GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "main_power_switch",
+    "target": "fuse_block_modular",
+    "voltage": "24V",
+    "sourcePin": "Terminal B",
+    "targetPin": "Main V+"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "faraday_storage_box",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "GND_REF"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "supercritical_burner_assembly",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "MOTOR_VCC"
+  },
+  {
+    "type": "power",
+    "source": "hybrid_control_unit",
+    "target": "supercritical_burner_assembly",
+    "voltage": "24V-PWM",
+    "sourcePin": "PWM_PUMP",
+    "targetPin": "SOLENOID_VCC"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "thermocouple_module",
+    "voltage": "5V",
+    "sourcePin": "CS_TEMP",
+    "targetPin": "CS"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "thermocouple_module",
+    "voltage": "5V",
+    "sourcePin": "MISO",
+    "targetPin": "SO"
+  },
+  {
+    "type": "data",
+    "source": "thermocouple_module",
+    "target": "high_temp_k_thermocouple",
+    "voltage": "analog",
+    "sourcePin": "T_POS",
+    "targetPin": "T_POS"
+  },
+  {
+    "type": "data",
+    "source": "thermocouple_module",
+    "target": "high_temp_k_thermocouple",
+    "voltage": "analog",
+    "sourcePin": "T_NEG",
+    "targetPin": "T_NEG"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "aux_coolant_pump",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "aux_coolant_pump",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "aux_coolant_pump",
+    "voltage": "24V-PWM",
+    "sourcePin": "PWM_AUX_COOL",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "supercritical_burner_assembly",
+    "voltage": "5V-PWM",
+    "sourcePin": "PEAK_THERMAL_CTRL",
+    "targetPin": "MODULATION_SIG"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "argon_degassing_unit",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "argon_degassing_unit",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "argon_degassing_unit",
+    "voltage": "5V",
+    "sourcePin": "DIGITAL_OUT_1",
+    "targetPin": "SOLENOID_CTRL"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "air_intake_actuator",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "air_intake_actuator",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "air_intake_actuator",
+    "voltage": "0-10V (via DAC) requested",
+    "sourcePin": "PWM_BURNER_AIR",
+    "targetPin": "SIG_0_10V"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "exhaust_gas_oxygen_sensor",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "HEATER_POS"
+  },
+  {
+    "type": "power",
+    "source": "exhaust_gas_oxygen_sensor",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "HEATER_NEG",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "exhaust_gas_oxygen_sensor",
+    "target": "hybrid_control_unit",
+    "voltage": "0-5V",
+    "sourcePin": "SIG_POS",
+    "targetPin": "AI_O2_LEVEL"
+  },
+  {
+    "type": "data",
+    "source": "analog_oil_pressure",
+    "target": "multi_fuel_engine",
+    "voltage": "0-5V-analog",
+    "sourcePin": "Signal",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "analog_coolant_temp",
+    "target": "multi_fuel_engine",
+    "voltage": "0-5V-analog",
+    "sourcePin": "Signal",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "main_power_switch",
+    "target": "mechanical_fuel_pump",
+    "voltage": "24V-Emergency-Bypass",
+    "sourcePin": "Terminal B",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "primary_battery_lfp",
+    "target": "power_dist_terminal_block",
+    "voltage": "24V",
+    "sourcePin": "V+",
+    "targetPin": "STUD_1"
+  },
+  {
+    "type": "power",
+    "source": "power_dist_terminal_block",
+    "target": "main_power_switch",
+    "voltage": "24V",
+    "sourcePin": "STUD_1",
+    "targetPin": "Terminal A"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "ammonia_leak_sensor",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "ammonia_leak_sensor",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "ammonia_leak_sensor",
+    "target": "hybrid_control_unit",
+    "voltage": "0-5V",
+    "sourcePin": "AOUT",
+    "targetPin": "AI_AMMONIA"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "compressor_relay",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "30_PWR_IN"
+  },
+  {
+    "type": "power",
+    "source": "compressor_relay",
+    "target": "orc_scavenge_compressor",
+    "voltage": "24V",
+    "sourcePin": "87_PWR_OUT",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "orc_scavenge_compressor",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "compressor_relay",
+    "voltage": "24V",
+    "sourcePin": "PWM_COMPRESSOR",
+    "targetPin": "86_COIL_POS"
+  },
+  {
+    "type": "power",
+    "source": "compressor_relay",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "85_COIL_GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "low_pressure_gel_pump",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "low_pressure_gel_pump",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "low_pressure_gel_pump",
+    "voltage": "5V-PWM",
+    "sourcePin": "GEL_PUMP_PWM",
+    "targetPin": "PWM_CTRL"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "jacket_pressure_sensor",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "jacket_pressure_sensor",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "jacket_pressure_sensor",
+    "target": "hybrid_control_unit",
+    "voltage": "0.5-4.5V",
+    "sourcePin": "SIG",
+    "targetPin": "AI_JACKET_P"
+  },
+  {
+    "type": "power",
+    "source": "e_stop_button",
+    "target": "safety_relay_module",
+    "voltage": "24V",
+    "sourcePin": "OUT",
+    "targetPin": "PWR_IN"
+  },
+  {
+    "type": "power",
+    "source": "safety_relay_module",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "safety_relay_module",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "COM_CONTACT_IN"
+  },
+  {
+    "type": "power",
+    "source": "ammonia_shutoff_solenoid",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "jacket_pressure_sensor",
+    "target": "pressure_threshold_comparator",
+    "voltage": "Analog",
+    "sourcePin": "SIG",
+    "targetPin": "SIG_IN"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "pressure_threshold_comparator",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "pressure_threshold_comparator",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "ammonia_leak_sensor",
+    "target": "safety_relay_module",
+    "voltage": "24V-Logic",
+    "sourcePin": "DOUT",
+    "targetPin": "SENSOR_TRIP_IN"
+  },
+  {
+    "type": "data",
+    "source": "pressure_threshold_comparator",
+    "target": "safety_relay_module",
+    "voltage": "24V-Logic",
+    "sourcePin": "DIGITAL_OUT",
+    "targetPin": "PRESSURE_TRIP_IN"
+  },
+  {
+    "type": "power",
+    "source": "safety_relay_module",
+    "target": "ammonia_shutoff_solenoid",
+    "voltage": "24V",
+    "sourcePin": "NO_CONTACT_OUT",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "data",
+    "source": "ammonia_leak_sensor",
+    "target": "fire_suppression_trigger_relay",
+    "voltage": "24V-Logic",
+    "sourcePin": "DOUT",
+    "targetPin": "ALARM_IN_1"
+  },
+  {
+    "type": "data",
+    "source": "pressure_threshold_comparator",
+    "target": "fire_suppression_trigger_relay",
+    "voltage": "24V-Logic",
+    "sourcePin": "DIGITAL_OUT",
+    "targetPin": "ALARM_IN_2"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "fire_suppression_trigger_relay",
+    "voltage": "24V",
+    "sourcePin": "12x Out",
+    "targetPin": "PWR_IN"
+  },
+  {
+    "type": "power",
+    "source": "fire_suppression_trigger_relay",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "e_stop_button",
+    "target": "safety_relay_module",
+    "voltage": "24V",
+    "sourcePin": "OUT",
+    "targetPin": "PWR_IN"
+  },
+  {
+    "type": "power",
+    "source": "main_power_switch",
+    "target": "safety_relay_module",
+    "voltage": "24V",
+    "sourcePin": "Terminal B",
+    "targetPin": "COM_CONTACT_IN"
+  },
+  {
+    "type": "power",
+    "source": "fire_suppression_trigger_relay",
+    "target": "electric_fire_suppression_unit",
+    "voltage": "24V-Trigger",
+    "sourcePin": "RELAY_OUT_POS",
+    "targetPin": "SOLENOID_VCC"
+  },
+  {
+    "type": "power",
+    "source": "electric_fire_suppression_unit",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "SOLENOID_GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "combustible_vapor_sensor",
+    "voltage": "24V (regulated to 5V via local module LDO)",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "combustible_vapor_sensor",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "combustible_vapor_sensor",
+    "target": "safety_relay_module",
+    "voltage": "24V-Logic (via optoisolator stage description)",
+    "sourcePin": "DOUT",
+    "targetPin": "SENSOR_TRIP_IN"
+  },
+  {
+    "type": "data",
+    "source": "combustible_vapor_sensor",
+    "target": "fire_suppression_trigger_relay",
+    "voltage": "24V-Logic",
+    "sourcePin": "DOUT",
+    "targetPin": "ALARM_IN_1"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "combustible_vapor_sensor_mq2",
+    "voltage": "24V (regulated to 5V via local module LDO)",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "combustible_vapor_sensor_mq2",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "combustible_vapor_sensor_mq2",
+    "target": "safety_relay_module",
+    "voltage": "24V-Logic (via optoisolator stage description)",
+    "sourcePin": "DOUT",
+    "targetPin": "SENSOR_TRIP_IN"
+  },
+  {
+    "type": "data",
+    "source": "combustible_vapor_sensor_mq2",
+    "target": "fire_suppression_trigger_relay",
+    "voltage": "24V-Logic",
+    "sourcePin": "DOUT",
+    "targetPin": "ALARM_IN_1"
+  },
+  {
+    "type": "power",
+    "source": "hybrid_control_unit",
+    "target": "nozzle_control_valve",
+    "voltage": "24V-Switched",
+    "sourcePin": "DIGITAL_OUT_1",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "nozzle_control_valve",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "power",
+    "label": "High-Pressure Fluid Feed",
+    "source": "mechanical_fuel_pump",
+    "target": "de_laval_nozzle_array",
+    "voltage": "N/A"
+  },
+  {
+    "type": "power",
+    "source": "hybrid_control_unit",
+    "target": "nozzle_control_valve",
+    "voltage": "24V-Switched",
+    "sourcePin": "DIGITAL_OUT_1",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "label": "Pump High Current Feed",
+    "source": "fuse_block_modular",
+    "target": "supercritical_feed_pump",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "source": "fuse_block_modular",
+    "target": "throttle_position_sensor",
+    "voltage": "24V (to local 5V regulator)",
+    "sourcePin": "12x Out",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "throttle_position_sensor",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "throttle_position_sensor",
+    "target": "hybrid_control_unit",
+    "voltage": "0-5V",
+    "sourcePin": "SIG_OUT",
+    "targetPin": "AI_THROTTLE_FEEDFORWARD"
+  },
+  {
+    "type": "power",
+    "source": "hybrid_control_unit",
+    "target": "steam_accumulator_bypass_solenoid",
+    "voltage": "24V-PWM",
+    "sourcePin": "PWM_ACCUM_BYPASS",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "steam_accumulator_bypass_solenoid",
+    "target": "fuse_block_modular",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "GND Bus"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "traction_inverter_24v",
+    "voltage": "0-5V (Aggregated)",
+    "sourcePin": "TORQUE_FILL_SIG",
+    "targetPin": "THROTTLE_INPUT"
+  },
+  {
+    "type": "data",
+    "source": "hybrid_control_unit",
+    "target": "traction_inverter_24v",
+    "voltage": "0-5V analog (PWM to Analog Filtered Stage Implementation Description Override Logic Update: Set to Sustain Phase 2 Parameters)",
+    "sourcePin": "PWM_DRIVE",
+    "targetPin": "TORQUE_REF"
+  }
+]
